@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Makan Ayam Kari",
+    "description": "Makan Ayam bersama Keluarga",
+    "category": "Kuliner",
+    "isCompleted": true,
+    "createdAt": "2026-03-02T06:05:42.262Z",
+    "updatedAt": "2026-03-03T02:31:27.223Z"
+  },
+  {
+    "id": 2,
+    "title": "Makan Ayam Geprek",
+    "description": "Makan Ayam geprek bersama teman",
+    "category": "Kuliner",
+    "isCompleted": false,
+    "createdAt": "2026-03-03T03:51:00.649Z",
+    "updatedAt": null
+  },
+  {
+    "id": 3,
+    "title": "Kopi Senja",
+    "description": "Menikmati kopi susu gula aren di kafe baru",
+    "category": "Kuliner",
+    "isCompleted": true,
+    "createdAt": "2026-03-03T09:00:00.000Z",
+    "updatedAt": null
+  },
+  {
+    "id": 4,
+    "title": "Daily Standup Meeting",
+    "description": "Update progres sprint mingguan dengan tim",
+    "category": "Produktivitas",
+    "isCompleted": false,
+    "createdAt": "2026-03-03T10:15:00.000Z",
+    "updatedAt": null
+  },
+  {
+    "id": 5,
+    "title": "Latihan Gitar",
+    "description": "Belajar chord dasar lagu baru",
+    "category": "Hobi",
+    "isCompleted": false,
+    "createdAt": "2026-03-03T11:30:00.000Z",
+    "updatedAt": null
+  },
+  {
+    "id": 6,
+    "title": "Sate Padang Pak Syukur",
+    "description": "Makan malam sate padang porsi double",
+    "category": "Kuliner",
+    "isCompleted": false,
+    "createdAt": "2026-03-03T19:00:00.000Z",
+    "updatedAt": null
+  },
+  {
+    "id": 7,
+    "title": "Belajar TypeScript",
+    "description": "Mendalami perbedaan export default dan named export",
+    "category": "Produktivitas",
+    "isCompleted": true,
+    "createdAt": "2026-03-03T14:00:00.000Z",
+    "updatedAt": "2026-03-03T15:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "title": "Push Rank Mobile Legends",
+    "description": "Mabar bareng squad sampai Mythic",
+    "category": "Hobi",
+    "isCompleted": false,
+    "createdAt": "2026-03-03T21:00:00.000Z",
+    "updatedAt": null
+  }
+]
